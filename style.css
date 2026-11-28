@@ -790,3 +790,49 @@ button:focus-visible {
   font-weight: 400;
   color: #94a3b8;
 }
+/* About Section */
+.about-intro {
+  max-width: 750px;
+  color: var(--text-soft);
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.about-card {
+  background: var(--card);
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  border-radius: 15px;
+  padding: 28px 24px;
+  transition: all 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--primary);
+  box-shadow: 0 12px 30px rgba(139, 92, 246, 0.18);
+}
+
+.about-card i {
+  font-size: 28px;
+  color: var(--primary-light);
+  margin-bottom: 14px;
+}
+
+.about-card h3 {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.about-card p {
+  color: var(--text-muted);
+  font-size: 15px;
+  margin: 0;
+}
