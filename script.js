@@ -33,8 +33,8 @@ const typingText = document.getElementById("typing-text");
 
 const words = [
     "Web Developer",
-    "C++ Programmer",
     "ICE Student",
+    "Software Engineer",
     "Tech Enthusiast"
 ];
 
